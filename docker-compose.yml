@@ -46,6 +46,7 @@ services:
     environment:
       - ALERTS_DIR=/tmp/alerts
       - INCIDENTS_DIR=/tmp/incidents
+      - AWS_ENDPOINT_URL=http://localstack:4566
     volumes:
       - shared-alerts:/tmp/alerts
       - shared-incidents:/tmp/incidents
